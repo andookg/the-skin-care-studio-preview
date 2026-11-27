@@ -1,0 +1,85 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Skin Care Studio · preview</title><meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@400;500;600&family=Geist+Mono&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#f6f1ea;--ink:#2b2420;--mute:#7a6d63;--line:#e2d8cc;--acc:#8a5a3c;--card:#fffdf9}
+*{box-sizing:border-box;margin:0}body{background:var(--paper);color:var(--ink);font:16px/1.6 Geist,system-ui,sans-serif}
+.serif{font-family:"Instrument Serif",serif;font-weight:400}
+.lbl{font:11px/1 "Geist Mono",monospace;letter-spacing:.16em;text-transform:uppercase;color:var(--mute)}
+.wrap{max-width:1040px;margin:0 auto;padding:0 22px}
+.bar{position:sticky;top:0;z-index:5;background:var(--ink);color:#f6f1ea;text-align:center;font:12px "Geist Mono",monospace;padding:7px 10px;letter-spacing:.05em}
+nav{display:flex;justify-content:space-between;align-items:center;padding:18px 0;border-bottom:1px solid var(--line)}
+nav .serif{font-size:24px}nav a.b{font-size:14px}
+a{color:inherit}.b{display:inline-block;background:var(--ink);color:var(--paper);text-decoration:none;padding:12px 20px;border-radius:8px;font-weight:500;border:0;font:500 15px Geist,sans-serif;cursor:pointer;transition:transform .08s,box-shadow .08s;box-shadow:0 3px 0 var(--acc)}
+.b:active{transform:translateY(3px);box-shadow:0 0 0 var(--acc)}
+.hero{padding:64px 0 40px;display:grid;gap:36px}
+.hero h1{font-size:clamp(48px,11vw,104px);line-height:.95}
+.hero h1 em{font-style:italic;color:var(--acc)}
+.u{background:no-repeat 0 100%/100% 8px url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 8' preserveAspectRatio='none'%3E%3Cpath d='M2 5 Q50 1 100 4 T198 3' stroke='%238a5a3c' stroke-width='2' fill='none'/%3E%3C/svg%3E");padding-bottom:6px}
+.hero p{max-width:34em;color:var(--mute);font-size:18px}
+.stage{background:repeating-linear-gradient(135deg,#efe7dc 0 1px,transparent 1px 9px),var(--paper);border:1px solid var(--line);border-radius:12px;padding:56px 22px;display:flex;justify-content:center}
+/* object: appointment card */
+.appt{width:min(380px,100%);background:var(--card);border-radius:36px;padding:30px 28px;box-shadow:0 18px 30px -18px rgba(60,40,25,.45),0 1px 0 #fff inset;position:relative;border:1px solid #eadfd2}
+.appt:before,.appt:after{content:"";position:absolute;top:58%;width:22px;height:22px;border-radius:50%;background:#efe7dc;border:1px solid #eadfd2}
+.appt:before{left:-12px}.appt:after{right:-12px}
+.appt hr{border:0;border-top:1.5px dashed var(--line);margin:18px -4px}
+.appt h3{font-size:34px;line-height:1}
+section{padding:72px 0;border-top:1px solid var(--line)}
+h2{font-size:clamp(36px,7vw,58px);line-height:1;margin:10px 0 28px}
+.svc{list-style:none;padding:0}.svc li{display:grid;grid-template-columns:1fr auto;gap:4px 20px;padding:18px 0;border-bottom:1px solid var(--line)}
+.svc b{font-family:"Instrument Serif",serif;font-weight:400;font-size:26px}.svc span{color:var(--mute);grid-column:1}.svc i{font:12px "Geist Mono",monospace;color:var(--acc);font-style:normal;grid-row:1;grid-column:2;align-self:center}
+.ph{background:#f3e3cf;padding:0 4px;border-radius:4px}
+.tag{transform:rotate(-2deg);background:var(--card);border-radius:36px 36px 36px 36px;padding:34px;max-width:520px;margin:auto;box-shadow:0 18px 30px -18px rgba(60,40,25,.45);border:1px solid #eadfd2;transition:transform .4s}
+.tag:hover{transform:rotate(0)}.tag .hole{width:16px;height:16px;border-radius:50%;border:1px solid var(--line);background:var(--paper);margin-bottom:18px}
+.tag h3{font-size:42px;line-height:1;margin:8px 0}
+.grid2{display:grid;gap:36px}
+form{display:grid;gap:14px}label{display:grid;gap:6px;font-size:14px}
+input,select,textarea{font:16px Geist,sans-serif;padding:12px;border:1px solid var(--line);border-radius:8px;background:#fffdf9;color:var(--ink);outline:none}
+input:focus,select:focus,textarea:focus{border-color:var(--acc)}
+.note{font-size:13px;color:var(--mute);border-left:2px solid var(--acc);padding-left:10px}
+.ok{display:none;text-align:center}.sent .ok{display:block}.sent form{display:none}
+table{border-collapse:collapse;width:100%}td{padding:9px 0;border-bottom:1px solid var(--line)}td:last-child{text-align:right;font-family:"Geist Mono",monospace;font-size:14px}
+footer{padding:36px 0 50px;border-top:1px solid var(--line);font-size:12px;color:var(--mute);text-align:center}
+@media(min-width:820px){.hero{grid-template-columns:1.2fr 1fr;align-items:center;padding:96px 0 72px}.grid2{grid-template-columns:1fr 1fr}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}.tag{transform:none}}
+</style></head><body>
+<div class="bar">PREVIEW · a concept site, not yet live for bookings</div>
+<div class="wrap" id="app"></div>
+<script>window.BIZ={"slug": "the-skin-care-studio", "name": "The Skin Care Studio", "shortName": "Christina", "displayBrand": "The Skin Care Studio", "tagline": "not hype. just skin truths.", "heroLabel": "Facials \u00b7 Acne \u00b7 Brows \u00b7 PMU", "heroEm": "skin", "heroLine": "se calgary", "intro": "29 years in skin therapy. Custom facials, acne support, aging skin, natural brows and semi-permanent makeup in a private SE Calgary studio. Real results, less overwhelm. More products don't always mean better results.", "city": "Calgary, Alberta", "address": "Private studio \u00b7 Chaparral, SE Calgary, Alberta", "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Chaparral+Calgary+Alberta", "phone": "403-803-9693", "email": "info@theskincarestudio.ca", "bookingUrl": "https://theskincarestudio.book.app/book-now", "instagram": "https://www.instagram.com/theskincarestudioyyc/", "instagramHandle": "@theskincarestudioyyc", "hours": [["Mon", "[hours to confirm]"], ["Tue", "[hours to confirm]"], ["Wed", "[hours to confirm]"], ["Thu", "[hours to confirm]"], ["Fri", "[hours to confirm]"], ["Sat", "[hours to confirm]"], ["Sun", "[hours to confirm]"]], "hoursNote": "By appointment in a private SE Calgary studio. Start with a consultation and book online.", "services": [{"name": "Skin imaging & consultations", "desc": "Start here: a look at your skin and current routine, so there's no guesswork.", "price": "[price]"}, {"name": "Personalized skin treatments", "desc": "Custom facials built around what your skin needs now: hydration, texture, congestion, dullness, aging or barrier repair.", "price": "[price]"}, {"name": "Acne support", "desc": "A calm, realistic plan for breakouts, redness and pigmentation, sometimes a full reset, sometimes fine-tuning.", "price": "[price]"}, {"name": "Skin imperfection removal", "desc": "Targeted treatment for sun spots, red veins, milia and skin tags.", "price": "[price]"}, {"name": "Semi-permanent makeup", "desc": "Soft, natural cosmetic tattooing for brows, eyeliner and lips that doesn't look tattooed.", "price": "[price]"}, {"name": "Natural brows & lashes", "desc": "Brow shaping, tinting and lash lift.", "price": "[price]"}, {"name": "Gel manis & nails", "desc": "Seasonal gel sets, from chocolate-brown French tips to Halloween looks.", "price": "[price]"}, {"name": "Facial waxing", "desc": "Gentle waxing for sensitive skin, with post-wax care.", "price": "[price]"}], "special": {"label": "Featured", "title": "Calm. Clarify. Radiate.", "desc": "Serene Azelaic Acid Serum, 10% azelaic acid for clearer, more even-looking skin. Ask Christina if it fits your routine. Current promos: see the Promos highlight on Instagram.", "price": "[promo details, to confirm]", "dates": "[offer dates, to confirm]", "cta": "Book a consultation"}, "about": "Christina has spent nearly three decades in professional aesthetics. Her approach is simple: take the guesswork out of skincare and build a routine that works for your skin, lifestyle and budget. Clients often come in with one concern, redness, acne, pigmentation or signs of aging, and find a few simple adjustments make a real difference. No pressure, no hype, natural results.", "aboutHeading": "29 years \u00b7 se calgary", "reviewsNote": "[Client reviews: to be added with permission]", "accent": "#9a7b6a", "maker": {"name": "ShapedSI", "url": "https://shapedsi.ca"}};</script>
+<script>
+const B=window.BIZ,e=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c])),
+p=s=>e(s).replace(/\[([^\]]+)\]/g,'<span class="ph">[$1]</span>');
+document.documentElement.style.setProperty('--acc',B.accent||'#8a5a3c');
+const today=new Date().toLocaleDateString('en-CA',{weekday:'short'}).slice(0,3);
+document.getElementById('app').innerHTML=`
+<nav><span class="serif">${e(B.shortName)}</span><a class="b" href="#book">Book now</a></nav>
+<header class="hero"><div><div class="lbl">Day spa · ${e(B.city)}</div>
+<h1 class="serif" style="margin:16px 0 22px">${e(B.name.replace(/ &.*/,''))} <em>skin</em><br><span class="u">&amp; spa</span></h1>
+<p>${p(B.intro)}</p><p style="margin-top:26px"><a class="b" href="#book">Request an appointment</a></p></div>
+<div class="stage"><div class="appt"><div class="lbl">Your next appointment</div><h3 class="serif" style="margin-top:10px">${e(B.tagline)}</h3>
+<p style="color:var(--mute);font-size:14px;margin-top:8px">${e(B.address)}</p><hr>
+<table>${B.hours.slice(1,6).map(h=>`<tr><td>${h[0]}</td><td>${h[1]}</td></tr>`).join('')}</table></div></div></header>
+<section id="services"><div class="lbl">Treatments</div><h2 class="serif">What we <em>offer</em></h2>
+<ul class="svc">${B.services.map(s=>`<li><b>${e(s.name)}</b><span>${p(s.desc)}</span><i>${p(s.price)}</i></li>`).join('')}</ul></section>
+<section style="background:transparent"><div class="tag"><div class="hole"></div><div class="lbl">${e(B.special.label)}</div>
+<h3 class="serif">${e(B.special.title)}</h3><p style="color:var(--mute)">${p(B.special.desc)}</p>
+<p style="margin-top:14px;font-family:'Geist Mono',monospace;font-size:13px">${p(B.special.price)} · ${p(B.special.dates)}</p>
+<p style="margin-top:20px"><a class="b" href="#book" onclick="document.querySelector('[name=svc]').value='${e(B.special.title)}'">Claim the fall special</a></p></div></section>
+<section id="about" class="grid2"><div><div class="lbl">About</div><h2 class="serif">A small spa, <span class="u">a slower day</span></h2></div>
+<div><p>${p(B.about)}</p><p class="note" style="margin-top:20px">${p(B.reviewsNote)}</p></div></section>
+<section id="book" class="grid2"><div><div class="lbl">Book now</div><h2 class="serif">Request a <em>visit</em></h2>
+<p class="note">Preview only. This demo form does not send anything yet. Once live, requests would go to the spa to confirm.</p></div>
+<div id="bk"><form onsubmit="event.preventDefault();bk.classList.add('sent')">
+<label>Name<input required name="n" autocomplete="name"></label>
+<label>Phone or email<input required name="c"></label>
+<label>Treatment<select name="svc">${B.services.map(s=>`<option>${e(s.name)}</option>`).join('')}<option>${e(B.special.title)}</option></select></label>
+<label>Preferred day<input type="date" name="d"></label>
+<label>Notes<textarea rows="3" name="m"></textarea></label>
+<button class="b" type="submit">Send request (demo)</button></form>
+<div class="ok"><h3 class="serif" style="font-size:36px">Thank you.</h3><p style="color:var(--mute)">In the live site, ${e(B.shortName)} would reply to confirm your time. (Demo: nothing was sent.)</p></div></div></section>
+<section id="visit" class="grid2"><div><div class="lbl">Visit</div><h2 class="serif">Find us</h2>
+<p>${e(B.address)}</p><p style="margin-top:10px"><a href="tel:${e(B.phone)}">${e(B.phone)}</a> · <a href="mailto:${e(B.email)}">${e(B.email)}</a></p>
+<p style="margin-top:18px"><a class="b" href="${e(B.mapsUrl)}" target="_blank" rel="noopener">Directions</a> &nbsp; <a href="${e(B.instagram)}" target="_blank" rel="noopener">Instagram ${e(B.instagramHandle)}</a></p></div>
+<table>${B.hours.map(h=>`<tr${h[0]==today?' style="color:var(--acc)"':''}><td>${h[0]}</td><td>${h[1]}</td></tr>`).join('')}</table></section>
+<footer>Free preview made for you by <a href="${e(B.maker.url)}">${e(B.maker.name)}</a>, shapedsi.ca</footer>`;
+</script></body></html>
